@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hackathon Code Minas - Inscrição de Equipes</title>
+</head>
+<body>
+
+    <h1>Hackathon Code Minas</h1>
+    <h2>Inscrição de equipes</h2>
+    <p>Inscreva sua equipe para o evento de programação de 24 horas.</p>
+
+    <!-- Os tipos e as regras abaixo foram definidos para atender à necessidade do evento. -->
+    <form method="post">
+
+        <div>
+            <label for="equipe">Nome da equipe:</label>
+            <input type="text" id="equipe" name="equipe"
+                   placeholder="Digite o nome da equipe"
+                   required>
+        </div>
+
+        <div>
+            <label for="lider">Nome do líder:</label>
+            <input type="text" id="lider" name="lider"
+                   placeholder="Digite o nome do responsável"
+                   required autocomplete="name">
+        </div>
+
+        <div>
+            <label for="email">E-mail do líder:</label>
+            <input type="email" id="email" name="email"
+                   placeholder="lider@exemplo.com"
+                   required autocomplete="email">
+        </div>
+
+        <div>
+            <label for="participantes">Quantidade de participantes:</label>
+            <input type="number" id="participantes" name="participantes"
+                   placeholder="Escolha de 2 a 5 pessoas"
+                   min="2" max="5" required>
+        </div>
+
+        <div>
+            <label for="area">Área do projeto:</label>
+            <select id="area" name="area" required>
+                <option value="">Selecione uma área</option>
+                <option value="educacao">Educação</option>
+                <option value="saude">Saúde</option>
+                <option value="meio-ambiente">Meio ambiente</option>
+                <option value="mobilidade">Mobilidade</option>
+            </select>
+        </div>
+
+        <div>
+            <label for="resumo">Resumo da ideia:</label>
+            <textarea id="resumo" name="resumo"
+                      rows="5" cols="40"
+                      placeholder="Explique brevemente a ideia do projeto"
+                      required></textarea>
+        </div>
+
+        <fieldset>
+            <legend>A equipe precisa de algum recurso de acessibilidade no local?</legend>
+
+            <input type="radio" id="acessibilidade-sim" name="acessibilidade" value="sim" required>
+            <label for="acessibilidade-sim">Sim</label>
+
+            <input type="radio" id="acessibilidade-nao" name="acessibilidade" value="nao">
+            <label for="acessibilidade-nao">Não</label>
+        </fieldset>
+
+        <div>
+            <label for="detalhes-acessibilidade">Se sim, informe qual recurso:</label>
+            <textarea id="detalhes-acessibilidade" name="detalhes_acessibilidade"
+                      rows="3" cols="40"
+                      placeholder="Descreva a necessidade de acessibilidade (opcional)"></textarea>
+        </div>
+
+        <button type="submit">Enviar inscrição</button>
+
+    </form>
+
+</body>
+</html>
