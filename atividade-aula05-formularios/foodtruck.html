@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Truck Sabor de Rua - Busca no Cardápio</title>
+</head>
+<body>
+
+    <h1>Food Truck Sabor de Rua</h1>
+    <h2>Buscar no cardápio</h2>
+    <p>Use os filtros abaixo para encontrar um produto.</p>
+
+    <!-- GET permite que os filtros apareçam na URL e que a busca seja compartilhada. -->
+    <form action="cardapio.html" method="get">
+
+        <div>
+            <label for="prato">Nome do prato:</label>
+            <input type="search" id="prato" name="prato"
+                   placeholder="Ex.: X-burger, batata frita">
+        </div>
+
+        <div>
+            <label for="categoria">Categoria:</label>
+            <select id="categoria" name="categoria">
+                <option value="todas">Todas</option>
+                <option value="lanches">Lanches</option>
+                <option value="porcoes">Porções</option>
+                <option value="bebidas">Bebidas</option>
+                <option value="doces">Doces</option>
+            </select>
+        </div>
+
+        <div>
+            <label for="preco">Preço máximo (R$):</label>
+            <input type="number" id="preco" name="preco"
+                   placeholder="Ex.: 30,00"
+                   min="0" step="0.01">
+        </div>
+
+        <button type="submit">Buscar</button>
+
+    </form>
+
+</body>
+</html>

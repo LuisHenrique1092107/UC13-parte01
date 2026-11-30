@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academia PowerFit - Ficha de Matrícula</title>
+</head>
+<body>
+
+    <h1>Academia PowerFit</h1>
+    <h2>Ficha de Matrícula</h2>
+    <p>Preencha os dados abaixo para realizar sua matrícula.</p>
+
+    <form method="get">
+
+        <div>
+            <label for="nome">Nome completo:</label>
+            <input type="text" id="nome" name="nome"
+                   placeholder="Digite seu nome completo"
+                   required minlength="5" autocomplete="name">
+        </div>
+
+        <div>
+            <label for="email">E-mail:</label>
+            <input type="email" id="email" name="email"
+                   placeholder="voce@exemplo.com"
+                   required autocomplete="email">
+        </div>
+
+        <div>
+            <label for="nascimento">Data de nascimento:</label>
+            <input type="date" id="nascimento" name="nascimento" required>
+        </div>
+
+        <fieldset>
+            <legend>Escolha o plano</legend>
+
+            <input type="radio" id="mensal" name="plano" value="mensal" required>
+            <label for="mensal">Mensal</label>
+
+            <input type="radio" id="trimestral" name="plano" value="trimestral">
+            <label for="trimestral">Trimestral</label>
+
+            <input type="radio" id="anual" name="plano" value="anual">
+            <label for="anual">Anual</label>
+        </fieldset>
+
+        <div>
+            <input type="checkbox" id="aptidao" name="aptidao" required>
+            <label for="aptidao">Declaro estar apto à atividade física</label>
+        </div>
+
+        <button type="submit">Fazer matrícula</button>
+
+    </form>
+
+</body>
+</html>
