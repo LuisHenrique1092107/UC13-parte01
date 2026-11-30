@@ -9,7 +9,3 @@ Back-end: autenticação e controle de acesso, banco de dados de alunos, horári
 # Link Wireframe Figma
 
 https://www.figma.com/design/JhU9sUTXhQIljZrQw2uMk8?node-id=3-2
-
-## Protótipos da Aula 3
-
-Acesse as prévias e os arquivos editáveis em [docs/PROTOTIPOS.md](docs/PROTOTIPOS.md).

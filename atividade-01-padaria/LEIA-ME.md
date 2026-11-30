@@ -2,7 +2,3 @@ Atividade guiada 1. Os horários e o endereço da página são fictícios e fora
 
 # Link wireframe Figma
  https://www.figma.com/design/FXBhfMOtECILC7hmh7uCel/Sem-t%C3%ADtulo
-
-## Protótipos da Aula 3
-
-Acesse as prévias e os arquivos editáveis em [docs/PROTOTIPOS.md](docs/PROTOTIPOS.md).
