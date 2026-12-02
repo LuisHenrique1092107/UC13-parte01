@@ -1,0 +1,22 @@
+/* No <head>: <link rel="stylesheet" href="style.css"> */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap");
+
+/* Paleta centralizada: todas as cores do exerc�cio ficam em :root. */
+:root { --cor-primaria:#7c4a1e; --cor-fundo:#fdf6ec; --cor-texto:#1f2937; --cor-menu:#fff; --cor-destaque:#fbbf24; --fonte-principal:"Poppins",Arial,sans-serif; }
+/* Reset e base tipogr�fica da p�gina. */
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family:var(--fonte-principal); color:var(--cor-texto); background:var(--cor-fundo); line-height:1.6; }
+/* Cabe�alho marrom com texto branco. */
+header { padding:1.5rem; color:var(--cor-menu); background:var(--cor-primaria); text-align:center; }
+/* Menu em linha sem marcadores. */
+nav ul { display:flex; justify-content:center; flex-wrap:wrap; gap:.5rem 1rem; list-style:none; }
+nav a { display:inline-block; padding:.4rem .75rem; color:var(--cor-menu); text-decoration:none; }
+/* Estados de mouse e teclado com destaque vis�vel. */
+nav a:hover, nav a:focus { color:var(--cor-texto); background:var(--cor-destaque); text-decoration:underline; }
+nav a:focus-visible { outline:2px solid var(--cor-destaque); outline-offset:3px; }
+/* �rea principal, recuo das listas e dist�ncia entre se��es. */
+main { padding:2rem 1.5rem; }
+main ul { padding-left:1.5rem; }
+main section + section { margin-top:2rem; }
+/* Rodap� com as cores da marca. */
+footer { padding:1rem 1.5rem; color:var(--cor-menu); background:var(--cor-primaria); }

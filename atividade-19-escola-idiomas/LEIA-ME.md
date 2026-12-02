@@ -2,4 +2,4 @@ Atividade 10 do Dia 2. A página organiza cursos, níveis, horários, professore
 
 # Link wireframe Figma
 
-https://www.figma.com/design/ryUvLTJzMhn5UL0BBq3ydP
+[Abrir no Figma](https://www.figma.com/design/ryUvLTJzMhn5UL0BBq3ydP)
