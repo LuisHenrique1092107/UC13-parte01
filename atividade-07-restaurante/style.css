@@ -1,0 +1,27 @@
+/* No <head>: <link rel="stylesheet" href="style.css"> */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap");
+
+/* Vari�veis; --cor-destaque corrige a vari�vel ausente no exemplo. */
+:root { --cor-primaria:#9a3412; --cor-fundo:#fff7ed; --cor-texto:#1f2937; --cor-destaque:#b45309; --cor-menu:#fff; --cor-foco:#fbbf24; --fonte:"Poppins",Arial,sans-serif; }
+/* Reset e estilos gerais. */
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family:var(--fonte); color:var(--cor-texto); background:var(--cor-fundo); line-height:1.6; }
+/* Seletor de elemento correto para a tag header. */
+header { padding:1.25rem 1.5rem; color:var(--cor-menu); background:var(--cor-primaria); }
+header h1 { color:var(--cor-menu); }
+/* Navega��o e estados de foco. */
+nav ul { display:flex; flex-wrap:wrap; gap:.5rem 1rem; list-style:none; }
+nav a { color:var(--cor-menu); text-decoration:none; }
+nav a:hover, nav a:focus { text-decoration:underline; outline:2px solid var(--cor-foco); outline-offset:2px; }
+/* Conte�do e imagem do prato. */
+main { padding:2rem 1.5rem; }
+main section + section { margin-top:2rem; }
+#cardapio img { display:block; max-width:100%; height:auto; margin-top:1rem; border-radius:.5rem; }
+/* Texto comum; o prato especial usa a regra mais espec�fica abaixo. */
+#cardapio p:not(.prato-do-dia) { color:var(--cor-texto); }
+/* Corre��o da especificidade, sem !important. */
+#cardapio .prato-do-dia { color:var(--cor-destaque); font-weight:700; }
+/* Links e rodap�. */
+a { color:var(--cor-primaria); }
+footer { margin-top:2rem; padding:1rem 1.5rem; color:var(--cor-menu); background:var(--cor-primaria); }
+footer a { color:var(--cor-menu); }

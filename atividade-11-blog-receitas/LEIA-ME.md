@@ -1,7 +1,7 @@
 Atividade 2 do Dia 2. As três receitas são artigos independentes. O aside “Receita da semana” fica fora do main conforme solicitado.
 
 # Link wireframe Figma
-https://www.figma.com/design/p4vxmjMTMzcANN33wuVEzu
+[Abrir no Figma](https://www.figma.com/design/p4vxmjMTMzcANN33wuVEzu)
 
 # Para que serve:
 Componente: permite corrigir o desenho uma vez e atualizar todos os cartões de receita.
