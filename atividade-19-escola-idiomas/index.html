@@ -1,42 +1,31 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Conheça os cursos de inglês, espanhol e Libras, os níveis, horários e professores da Fala Mundo.">
-    <title>Fala Mundo — Cursos de idiomas e Libras</title>
-    <link rel="stylesheet" href="style.css">
-  </head>
-  <body>
-<header>
-      <h1>Escola de Idiomas Fala Mundo</h1>
-      <nav aria-label="Navegação principal">
-        <ul>
-          <li><a href="#cursos">Cursos</a></li>
-          <li><a href="#equipe">Professores</a></li>
-          <li><a href="#perguntas">Perguntas frequentes</a></li>
-        </ul>
-      </nav>
-    </header>
-    <main>
-      <!-- SEÇÃO: CURSOS -->
-      <section id="cursos">
-        <h2>Cursos</h2>
-        <article><h3>Inglês</h3><p>Níveis: iniciante, intermediário e avançado. Horários: manhã, tarde e noite.</p></article>
-        <article><h3>Espanhol</h3><p>Níveis: iniciante e intermediário. Horários: manhã e noite.</p></article>
-        <article><h3>Libras</h3><p>Níveis: básico e intermediário. Horários: tarde e noite.</p></article><p><a href="#matricula" class="botao matricula">Matricule-se</a></p></section><section id="matricula"><h2>Matrícula</h2><p>Entre em contato com a escola para saber como concluir sua inscrição.</p></section>
-      <!-- SEÇÃO: EQUIPE DE PROFESSORES -->
-      <section id="equipe">
-        <h2>Equipe de professores</h2>
-        <ul><li>Professora Ana — inglês</li><li>Professor Diego — espanhol</li><li>Professora Marina — Libras</li></ul>
-      </section>
-      <!-- SEÇÃO: PERGUNTAS FREQUENTES -->
-      <section id="perguntas">
-        <h2>Perguntas frequentes</h2>
-        <article><h3>Como faço uma aula experimental?</h3><p>Entre em contato para combinar um horário.</p></article>
-        <article><h3>Preciso comprar material?</h3><p>A equipe informa os materiais recomendados na matrícula.</p></article>
-      </section>
-    </main>
-    <footer><p>Escola de Idiomas Fala Mundo — projeto fictício.</p></footer>
-  </body>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fala Mundo — Cursos e matrícula</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="py-4"><div class="container"><h1>Escola de Idiomas Fala Mundo</h1><nav aria-label="Navegação principal"><ul class="nav"><li class="nav-item"><a class="nav-link" href="#cursos">Cursos</a></li><li class="nav-item"><a class="nav-link" href="#matricula">Matrícula</a></li><li class="nav-item"><a class="nav-link" href="#equipe">Professores</a></li></ul></nav></div></header>
+  <main class="container py-4">
+    <section id="cursos" class="mb-5"><h2>Cursos</h2><div class="row g-3">
+      <div class="col-12 col-md-4"><article class="card h-100"><div class="card-body"><h3 class="h5">Inglês</h3><p>Níveis iniciante, intermediário e avançado.</p></div></article></div>
+      <div class="col-12 col-md-4"><article class="card h-100"><div class="card-body"><h3 class="h5">Espanhol</h3><p>Níveis iniciante e intermediário.</p></div></article></div>
+      <div class="col-12 col-md-4"><article class="card h-100"><div class="card-body"><h3 class="h5">Libras</h3><p>Níveis básico e intermediário.</p></div></article></div>
+    </div></section>
+    <section id="matricula" class="mb-5"><h2>Matrícula</h2><form class="row g-3">
+      <div class="col-12 col-md-6"><label class="form-label" for="nome">Nome completo</label><input class="form-control" id="nome" name="nome" type="text" required></div>
+      <div class="col-12 col-md-6"><label class="form-label" for="email">E-mail</label><input class="form-control" id="email" name="email" type="email" required></div>
+      <div class="col-12 col-md-6"><label class="form-label" for="idioma">Idioma</label><select class="form-select" id="idioma" name="idioma" required><option value="">Selecione</option><option>Inglês</option><option>Espanhol</option><option>Libras</option></select></div>
+      <fieldset class="col-12 col-md-6"><legend class="fs-6">Nível</legend><div class="form-check"><input class="form-check-input" id="iniciante" name="nivel" type="radio" value="iniciante" required><label class="form-check-label" for="iniciante">Iniciante</label></div><div class="form-check"><input class="form-check-input" id="intermediario" name="nivel" type="radio" value="intermediario"><label class="form-check-label" for="intermediario">Intermediário</label></div><div class="form-check"><input class="form-check-input" id="avancado" name="nivel" type="radio" value="avancado"><label class="form-check-label" for="avancado">Avançado</label></div></fieldset>
+      <fieldset class="col-12"><legend class="fs-6">Turnos preferidos</legend><div class="form-check form-check-inline"><input class="form-check-input" id="manha" name="turnos" type="checkbox" value="manha"><label class="form-check-label" for="manha">Manhã</label></div><div class="form-check form-check-inline"><input class="form-check-input" id="tarde" name="turnos" type="checkbox" value="tarde"><label class="form-check-label" for="tarde">Tarde</label></div><div class="form-check form-check-inline"><input class="form-check-input" id="noite" name="turnos" type="checkbox" value="noite"><label class="form-check-label" for="noite">Noite</label></div></fieldset>
+      <div class="col-12"><button class="btn btn-primary" type="submit">Enviar interesse</button></div>
+    </form><div class="alert alert-success mt-3" role="status">Recebemos seu interesse. A equipe entrará em contato para confirmar a matrícula.</div></section>
+    <section id="equipe"><h2>Equipe de professores</h2><ul><li>Professora Ana — inglês</li><li>Professor Diego — espanhol</li><li>Professora Marina — Libras</li></ul></section>
+  </main>
+  <footer class="py-4"><div class="container">Escola de Idiomas Fala Mundo — projeto fictício.</div></footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
 </html>

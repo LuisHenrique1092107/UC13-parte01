@@ -1,0 +1,12 @@
+:root {
+  --barbearia-fundo: #111111;
+  --barbearia-superficie: #1b1b1b;
+  --barbearia-texto: #f5f5f5;
+  --barbearia-dourado: #d4a017;
+}
+
+body { color: var(--barbearia-texto); background: var(--barbearia-fundo); }
+.navbar, footer { background: #080808; }
+.navbar-brand, .navbar .nav-link, h1, h2 { color: var(--barbearia-dourado); }
+.card { color: var(--barbearia-texto); background: var(--barbearia-superficie); border-color: #4b3b12; }
+.btn-warning { --bs-btn-bg: var(--barbearia-dourado); --bs-btn-border-color: var(--barbearia-dourado); color: #111; }
