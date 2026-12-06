@@ -1,26 +1,26 @@
-/* No <head>: <link rel="stylesheet" href="style.css"> */
+ 
 @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap");
 
-/* Paleta e tipografia usadas na p�gina. */
+ 
 :root { --cor-primaria:#9d174d; --cor-fundo:#fff7fb; --cor-texto:#1f2937; --cor-menu:#fff; --cor-topo:#fce7f3; --cor-destaque:#dcfce7; --cor-texto-destaque:#14532d; --cor-foco:#9d174d; --fonte:"Poppins",Arial,sans-serif; }
-/* Reset e estilos base. */
+ 
 * { margin:0; padding:0; box-sizing:border-box; }
 body { font-family:var(--fonte); color:var(--cor-texto); background:var(--cor-fundo); line-height:1.6; }
-/* H1/H2 usam uma segunda fonte, diferente do texto. */
+ 
 h1, h2 { font-family:Georgia,"Times New Roman",serif; line-height:1.2; }
-/* Cabe�alho e navega��o. */
+ 
 header { padding:1.5rem; color:var(--cor-menu); background:var(--cor-primaria); }
 nav ul { display:flex; flex-wrap:wrap; gap:.5rem 1rem; list-style:none; }
 nav a { display:inline-block; padding:.4rem .75rem; color:var(--cor-menu); text-decoration:none; }
 nav a:hover, nav a:focus { text-decoration:underline; outline:2px solid var(--cor-foco); outline-offset:2px; }
-/* ID da se��o de abertura com o fundo rosa-claro pedido. */
+ 
 #inicio { padding:1.5rem; background:var(--cor-topo); }
-/* Classe da pr�xima data especial, com fundo verde-claro e negrito. */
+ 
 .destaque { margin:1rem 0; padding:.75rem 1rem; color:var(--cor-texto-destaque); background:var(--cor-destaque); font-weight:700; border-left:4px solid var(--cor-texto-destaque); }
-/* Conte�do e listras nos itens �mpares de cada lista. */
+ 
 main { padding:2rem 1.5rem; }
 main ul { padding-left:1.5rem; }
 main ul li:nth-child(odd) { background:#f3f4f6; }
 main section + section { margin-top:1.5rem; }
-/* Rodap�. */
+ 
 footer { padding:1rem 1.5rem; color:var(--cor-menu); background:var(--cor-primaria); }

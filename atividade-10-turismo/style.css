@@ -1,27 +1,59 @@
-/* <head> nesta pasta: href="style.css"; dentro de pacotes/: href="../style.css". */
+ 
 @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap");
 
-/* Uma paleta e fonte para todas as p�ginas do site. */
-:root { --cor-primaria:#005ab5; --cor-fundo:#f8fafc; --cor-texto:#1f2937; --cor-link:#005ab5; --cor-hover:#003b75; --cor-menu:#fff; --cor-foco:#fbbf24; --fonte:"Poppins",Arial,sans-serif; }
-/* Reset e identidade tipogr�fica. */
+ 
+:root { --cor-primaria:#176b4d; --cor-fundo:#f4f8f2; --cor-texto:#20352d; --cor-link:#176b4d; --cor-hover:#0c4934; --cor-menu:#fff; --cor-foco:#fbbf24; --fonte:"Poppins",Arial,sans-serif; }
+ 
 * { margin:0; padding:0; box-sizing:border-box; }
 body { font-family:var(--fonte); color:var(--cor-texto); background:var(--cor-fundo); line-height:1.6; }
 h1, h2, h3 { color:var(--cor-primaria); line-height:1.25; }
-/* Cabe�alho e links do menu, repetidos em cada p�gina. */
+ 
 header { padding:1.25rem 1.5rem; color:var(--cor-menu); background:var(--cor-primaria); }
 header h1 { color:var(--cor-menu); }
 nav ul { display:flex; flex-wrap:wrap; gap:.5rem 1rem; list-style:none; }
 nav a { display:inline-block; padding:.35rem .65rem; color:var(--cor-menu); text-decoration:none; }
 nav a:hover, nav a:focus { text-decoration:underline; outline:2px solid var(--cor-foco); outline-offset:2px; }
-/* Conte�do e imagens com espa�amento simples. */
+ 
 main { padding:2rem 1.5rem; }
 main > section, main > p, main > img { margin-bottom:1rem; }
 article { margin:1.5rem 0; }
 article img, main > img { display:block; max-width:100%; height:auto; margin:.75rem 0; }
-/* Links do conte�do e indica��o de foco. */
+ 
 a { color:var(--cor-link); }
 a:hover, a:focus { color:var(--cor-hover); }
 a:focus-visible { outline:2px solid var(--cor-foco); outline-offset:2px; }
-/* Rodap� compartilhado. */
+ 
 footer { padding:1rem 1.5rem; color:var(--cor-menu); background:var(--cor-primaria); }
 footer a { color:var(--cor-menu); }
+
+ 
+.cartoes-destino {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 24px;
+}
+.cartao-destino {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 240px;
+  min-width: 0;
+  margin: 0;
+  padding: 20px;
+  background: #fff;
+  border: 1px solid #d5e4dc;
+  border-radius: 12px;
+}
+.cartao-destino img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  margin: 12px 0;
+  border-radius: 8px;
+}
+.cartao-destino p:last-of-type {
+  margin-top: auto;
+  padding-top: 16px;
+}
+

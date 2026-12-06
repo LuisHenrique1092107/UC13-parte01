@@ -1,11 +1,133 @@
 <!doctype html>
-<html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Semana de Tecnologia do SENAC — Programação e inscrição</title></head>
-<body><header><h1>Semana de Tecnologia do SENAC</h1><nav aria-label="Navegação principal"><ul><li><a href="#programacao">Programação</a></li><li><a href="#palestrantes">Palestrantes</a></li><li><a href="#local">Local</a></li><li><a href="#inscricao">Inscrição</a></li></ul></nav></header>
-<main><section id="programacao"><h2>Programação — 12 a 14 de agosto de 2026</h2><ol><li><strong>Dia 1 — Desenvolvimento web:</strong> abertura, HTML e criação de páginas.</li><li><strong>Dia 2 — Segurança digital:</strong> privacidade, senhas e proteção de dados.</li><li><strong>Dia 3 — Inteligência artificial:</strong> aplicações, demonstrações e encerramento.</li></ol></section>
-<section id="palestrantes"><h2>Palestrantes</h2>
-<article><h3>Ana Ribeiro</h3><img src="img/ana-ribeiro.jpg" alt="Foto de Ana Ribeiro, palestrante de inteligência artificial" width="1122" height="1402"><p>Tema: Inteligência artificial aplicada à educação.</p></article>
-<article><h3>Bruno Lima</h3><img src="img/bruno-lima.jpg" alt="Foto de Bruno Lima, palestrante de segurança digital" width="1122" height="1402"><p>Tema: Segurança digital para todos.</p></article>
-<article><h3>Carla Souza</h3><img src="img/carla-souza.jpg" alt="Foto de Carla Souza, palestrante de desenvolvimento web" width="1122" height="1402"><p>Tema: Primeiros passos em desenvolvimento web.</p></article></section>
-<section id="local"><h2>Local</h2><p>Auditório SENAC — Pouso Alegre, Minas Gerais.</p><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Senac+Pouso+Alegre+MG" target="_blank" rel="noopener noreferrer">Ver o local no mapa</a></p></section>
-<section id="inscricao"><h2>Inscrição</h2><p>Inscrições gratuitas para estudantes, sujeitas à lotação.</p><p><a href="mailto:eventos@senac.exemplo?subject=Inscri%C3%A7%C3%A3o%20na%20Semana%20de%20Tecnologia">Solicitar inscrição por e-mail</a></p></section></main>
-<footer><p>Semana de Tecnologia do SENAC.</p></footer></body></html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Semana de Tecnologia do SENAC — Programação e inscrição</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+  <header>
+    <div class="container">
+      <h1>Semana de Tecnologia do SENAC</h1>
+
+      <nav aria-label="Navegação principal">
+        <ul>
+          <li><a href="#programacao">Programação</a></li>
+          <li><a href="#palestrantes">Palestrantes</a></li>
+          <li><a href="#local">Local</a></li>
+          <li><a href="#inscricao">Inscrição</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero" class="hero">
+      <div class="container">
+        <div class="hero-texto">
+          <p>12 a 14 de agosto de 2026</p>
+          <h2>Três dias para explorar novas tecnologias</h2>
+          <p>Palestras sobre desenvolvimento web, segurança digital e inteligência artificial.</p>
+          <a href="#inscricao">Faça sua inscrição</a>
+        </div>
+
+        <div class="hero-destaque">
+          <h3>Semana de Tecnologia</h3>
+          <p>Auditório SENAC</p>
+          <p>Pouso Alegre, Minas Gerais</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="programacao">
+      <div class="container">
+        <h2>Programação — 12 a 14 de agosto de 2026</h2>
+
+        <ol class="dias-programacao">
+          <li>
+            <strong>Dia 1 — Desenvolvimento web</strong>
+            <p>Abertura, HTML e criação de páginas.</p>
+          </li>
+          <li>
+            <strong>Dia 2 — Segurança digital</strong>
+            <p>Privacidade, senhas e proteção de dados.</p>
+          </li>
+          <li>
+            <strong>Dia 3 — Inteligência artificial</strong>
+            <p>Aplicações, demonstrações e encerramento.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="palestrantes">
+      <div class="container">
+        <h2>Palestrantes</h2>
+
+        <div class="lista-palestrantes">
+          <article id="ana-ribeiro">
+            <h3>Ana Ribeiro</h3>
+            <img src="img/ana-ribeiro.jpg" alt="Foto de Ana Ribeiro" />
+            <p>Tema: Inteligência artificial aplicada à educação.</p>
+          </article>
+
+          <article id="bruno-lima">
+            <h3>Bruno Lima</h3>
+            <img src="img/bruno-lima.jpg" alt="Foto de Bruno Lima" />
+            <p>Tema: Segurança digital para todos.</p>
+          </article>
+
+          <article id="carla-souza">
+            <h3>Carla Souza</h3>
+            <img src="img/carla-souza.jpg" alt="Foto de Carla Souza" />
+            <p>Tema: Primeiros passos em desenvolvimento web.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="local">
+      <div class="container">
+        <h2>Local</h2>
+        <p>Auditório SENAC — Pouso Alegre, Minas Gerais.</p>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Senac+Pouso+Alegre+MG"
+           target="_blank" rel="noopener noreferrer">Ver o local no mapa</a>
+      </div>
+    </section>
+
+    <section id="inscricao">
+      <div class="container">
+        <h2>Inscrição</h2>
+        <p>Inscrições gratuitas para estudantes, sujeitas à lotação.</p>
+        <a href="mailto:eventos@senac.exemplo?subject=Inscri%C3%A7%C3%A3o%20na%20Semana%20de%20Tecnologia">
+          Solicitar inscrição por e-mail
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div>
+        <h2>Semana de Tecnologia</h2>
+        <p>Evento do SENAC em Pouso Alegre.</p>
+      </div>
+
+      <div>
+        <h2>Navegação</h2>
+        <ul>
+          <li><a href="#programacao">Programação</a></li>
+          <li><a href="#palestrantes">Palestrantes</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h2>Local e inscrição</h2>
+        <p><a href="#local">Como chegar</a></p>
+        <p><a href="#inscricao">Inscreva-se</a></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
