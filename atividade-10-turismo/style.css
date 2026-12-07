@@ -4,3 +4,4 @@ body { background: var(--turismo-fundo); font-family: Poppins, Arial, sans-serif
 header, footer { color: #fff; background: var(--turismo-verde); padding: 1rem 1.5rem; }
 header h1 { color: #fff; }
 .nav-link, footer a { color: #fff; }
+.imagem-destino { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; }

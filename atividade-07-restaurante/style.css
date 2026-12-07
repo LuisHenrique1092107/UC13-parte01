@@ -4,3 +4,4 @@ body { color: var(--restaurante-texto); background: var(--restaurante-fundo); fo
 .navbar, footer { color: #fff; background: var(--restaurante-terracota); }
 .navbar-brand, .navbar .nav-link { color: #fff; }
 .card { border-color: #ead8c9; }
+.imagem-prato { width: 100%; height: 180px; object-fit: cover; }
