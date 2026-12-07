@@ -23,3 +23,21 @@ O paragrafo do prato no HTML recebeu a classe `prato-do-dia`, para que a regra c
 4. **Imagem com largura fixa:** width de 500px podia ultrapassar o cartão. A imagem agora usa width:100%, max-width:100% e height:auto.
 
 O seletor universal já usa box-sizing:border-box no início de style.css. O HTML usa .container no cabeçalho, nas seções e no rodapé, e .pratos envolve o cartão .prato.
+
+# Aula 08 — correções Bootstrap no Restaurante
+
+1. A folha local vem depois do CSS Bootstrap.
+2. O menu usa `data-bs-target="#menu-restaurante"`, igual ao `id` do menu.
+3. O bundle Bootstrap está no fim do `body` para o botão funcionar.
+4. Os cartões estão dentro de uma linha `row`.
+5. Quatro pratos usam `col-12 col-md-6 col-lg-3`, para ocupar 12 colunas no desktop.
+
+# Aula 09 — erros de JavaScript do Restaurante
+
+O `script.js` contém a versão corrigida. Para completar a prática, execute os exemplos incorretos fornecidos no ebook, um por vez no Console, e anote a mensagem exata do seu navegador.
+
+1. String sem aspas de fechamento: corrija as aspas de `pratoDoDia`.
+2. `const` sem valor inicial: atribua o valor ao declarar a constante.
+3. Declarar `let clientesHoje` duas vezes: declare uma vez e depois faça atribuição.
+4. Reatribuir uma constante: use `let` para o preço que muda.
+5. Usar `pratodoDia` em vez de `pratoDoDia`: JavaScript diferencia maiúsculas e minúsculas.
