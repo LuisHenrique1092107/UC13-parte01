@@ -1,0 +1,58 @@
+:root {
+    --cor-primaria: #7c4a1e;
+    --cor-fundo: #fdf6ec;
+    --cor-texto: #1f2937;
+    --fonte-principal: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+    --cor-texto-menu: #ffffff;
+    --cor-destaque-menu: #1f2937;
+    --fundo-destaque-menu: #fdf6ec;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--fonte-principal);
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    line-height: 1.6;
+}
+
+header {
+    background-color: var(--cor-primaria);
+    color: #ffffff;
+    padding: 1rem 0;
+    text-align: center;
+}
+
+nav ul {
+    list-style: none;
+}
+
+nav a {
+    display: inline-block;
+    color: var(--cor-texto-menu);
+    text-decoration: none;
+    padding: 8px 12px;
+    border-radius: 4px;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+nav a:hover,
+nav a:focus {
+    color: var(--cor-destaque-menu);
+    background-color: var(--fundo-destaque-menu);
+    text-decoration: underline;
+}
+
+nav a:focus-visible {
+    outline: 2px solid #ffffff;
+    outline-offset: 2px;
+}
+
+main ul {
+    padding-left: 24px;
+}

@@ -1,0 +1,71 @@
+:root {
+    --cor-primaria: #fb4d93;
+    --cor-fundo: #f8fafc;
+    --cor-texto: #1f2937;
+    --fonte-principal: Arial, sans-serif;
+
+    --cor-texto-menu: #ffffff;
+    --cor-destaque-menu: #1f2937;
+    --fundo-destaque-menu: #fdf6ec;
+
+    --cor-fundo-destaque: #fcef7b;
+    --cor-texto-destaque: #1f2937;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--fonte-principal);
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    line-height: 1.6;
+}
+
+main {
+    padding: 32px 24px;
+}
+
+main ul,
+main ol {
+    padding-left: 24px;
+}
+
+.destaque {
+    background-color: var(--cor-fundo-destaque);
+    color: var(--cor-texto-destaque);
+    font-weight: 700;
+    padding: 16px;
+    margin-bottom: 24px;
+}
+
+header {
+    background-color: var(--cor-primaria);
+    color: #ffffff;
+}
+
+#inicio {
+    background-color: var(--cor-fundo-destaque);
+    padding: 24px;
+}
+
+nav ul {
+    list-style: none;
+}
+
+nav a {
+    display: inline-block;
+    color: var(--cor-texto-menu);
+    text-decoration: none;
+    padding: 8px 12px;
+}
+
+nav a:hover,
+nav a:focus {
+    color: var(--cor-destaque-menu);
+    background-color: var(--fundo-destaque-menu);
+    text-decoration: underline;
+}
